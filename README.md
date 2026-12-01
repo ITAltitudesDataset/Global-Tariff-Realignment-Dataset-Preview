@@ -350,3 +350,8 @@ Original USITC, CBP, and WTO source materials remain subject to their applicable
 - [Geothermal Electricity Capacity](https://github.com/ITAltitudesDataset/geothermal-electricity-capacity-dataset)
 
 **[Explore Our Complete Dataset Catalog](https://github.com/ITAltitudesDataset)**
+
+
+## Jupyter Notebook Preview Walkthrough
+
+Explore the dataset with a reproducible Python notebook: [Global_Tariff_Preview_Exploration.ipynb](Global_Tariff_Preview_Exploration.ipynb). The notebook uses only the public 50-row preview and includes dataset-specific exploratory analysis and limitations.
